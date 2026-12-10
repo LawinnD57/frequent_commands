@@ -579,3 +579,6 @@ route DELETE 133.12.0.0
 
 
 
+
+# tmux - mouse scroll + big scrollback
+printf 'set -g mouse on\nset -g history-limit 50000\n' >> ~/.tmux.conf && tmux source-file ~/.tmux.conf 2>/dev/null; tmux set -g mouse on 2>/dev/null; echo done
