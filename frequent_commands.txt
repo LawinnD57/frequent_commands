@@ -585,3 +585,6 @@ printf 'set -g mouse on\nset -g history-limit 50000\n' >> ~/.tmux.conf && tmux s
 
 # tmux - start OR attach a named session (survives, unlike `tmux a` alone)
 tmux new -A -s htb -c ~/htb
+
+# firefox on WSLg - detach fully (setsid + </dev/null) so it survives the tmux/WSL session
+setsid firefox-esr "http://spindle.htb/" </dev/null >/dev/null 2>&1 & disown
